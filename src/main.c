@@ -1,7 +1,6 @@
 #include "raylib.h"
-#include <stdlib.h>
-#include <stdio.h>
-#include <time.h>
+#include <stdlib.h> /* for malloc, free */
+#include <time.h> /* for time(NULL) in random seed */
 
 typedef struct Vector2i {
 	int x;
@@ -281,7 +280,7 @@ int main(void)
 
     InitWindow(screenWidth, screenHeight, "Snake Game");
     SetWindowState(FLAG_WINDOW_RESIZABLE | FLAG_MSAA_4X_HINT);
-    // SetWindowMinSize(screenWidth, screenHeight);
+    /* SetWindowMinSize(screenWidth, screenHeight); */
     SetTargetFPS(240);
 
     Image icon = LoadImage("resources/logo.png");
